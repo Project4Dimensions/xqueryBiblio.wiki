@@ -77,6 +77,8 @@ Established relational models have rigid table-like structures. So-called ‘doc
 
 Two widely adopted standard formats or encodings characterize semi-structured information: XML (Extensible Markup Language) (HAROLD and MEANS 2004) and JSON (JavaScript Object Notation) (CROCKFORD 2008).
 
+*A fragment of XML*
+
 <pre>
 &lt;personname&gt;
     &lt;firstname&gt;Aziz&lt;/firstname&gt;
@@ -84,7 +86,7 @@ Two widely adopted standard formats or encodings characterize semi-structured in
 &lt;/personname&gt;
 </pre>
 
-*A fragment of XML*
+*A fragment of JSON*
 
 <pre>
 {
@@ -94,8 +96,6 @@ Two widely adopted standard formats or encodings characterize semi-structured in
   }
 }
 </pre>
-
-*A fragment of JSON*
 
 ## Before XML and JSON
 
