@@ -15,9 +15,6 @@ Jaffe, Ludwig, Mila Simões de Abreu, Cris Buco, and Maxim Jaffe. 2014.
 
 [a]: http://issuu.com/fbaul/docs/alteribi1/143
 
-
-The article is reproduced below.
-
 # Behind a ‘NoSQL’ approach in the development of a bibliography ‘captabase’ for rupestrian imagery
 
 
