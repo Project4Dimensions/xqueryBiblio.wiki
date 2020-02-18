@@ -11,7 +11,7 @@ The article “Behind a ‘NoSQL’ approach (…)”, which documents the ventu
 Jaffe, Ludwig, Mila Simões de Abreu, Cris Buco, and Maxim Jaffe. 2014.
 “Behind a ‘NoSQL’ approach in the development of a bibliography ‘captabase’ for rupestrian imagery.”
 *Altar Ibi* 1: 143–150.
-[http://issuu.com/fbaul/docs/alteribi1/143][0].
+[http://issuu.com/fbaul/docs/alteribi1/143][a].
 
 [a]: http://issuu.com/fbaul/docs/alteribi1/143
 
