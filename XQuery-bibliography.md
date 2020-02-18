@@ -31,8 +31,7 @@ The I Congress on “Global Heritage Management” (24–25 February 2014, Audit
 
 ## Words and meaning
 
->‘When I use a word,’ Humpty Dumpty said, in rather a scornful tone, ‘it means just what I choose it to mean—neither more nor less.’
-
+>‘When I use a word,’ Humpty Dumpty said, in rather a scornful tone, ‘it means just what I choose it to mean—neither more nor less.’<br>
 >— Lewis Carroll, *Through the Looking Glass, and What Alice Found There* (1872)
 (CARROLL 1917, 99)
 
@@ -81,10 +80,10 @@ Established relational models have rigid table-like structures. So-called ‘doc
 Two widely adopted standard formats or encodings characterize semi-structured information: XML (Extensible Markup Language) (HAROLD and MEANS 2004) and JSON (JavaScript Object Notation) (CROCKFORD 2008).
 
 <pre>
-<personname>
-    <firstname>Aziz</firstname>
-    <surname>Ab’Saber</surname>
-</personname>
+&lt;personname&gt;
+    &lt;firstname&gt;Aziz&lt;/firstname&gt;
+    &lt;surname&gt;Ab’Saber&lt;/surname&gt;
+&lt;/personname&gt;
 
 *A fragment of XML*
 
@@ -96,7 +95,7 @@ Two widely adopted standard formats or encodings characterize semi-structured in
 }
 
 *A fragment of JSON*
-<pre>
+</pre>
 
 ## Before XML and JSON
 
