@@ -32,6 +32,7 @@ The I Congress on “Global Heritage Management” (24–25 February 2014, Audit
 ## Words and meaning
 
 >‘When I use a word,’ Humpty Dumpty said, in rather a scornful tone, ‘it means just what I choose it to mean—neither more nor less.’
+
 >— Lewis Carroll, *Through the Looking Glass, and What Alice Found There* (1872)
 (CARROLL 1917, 99)
 
@@ -42,6 +43,7 @@ SQL is an acronym for Structured Query Language (GENNICK 2010), a programming la
 ## About capta
 
 >“Not data but capta.”
+
 >— Christopher Chippindale
 
 The word ‘capta’ was possibly first coined in 1991 when Christopher Chippindale argued the correctness of that word in an editorial of *Antiquity* (CHIPPINDALE 1991, 442).
@@ -58,7 +60,8 @@ In 1989, members of the Cooperativa Archeologica «Le Orme dell’Uomo» advocat
 
 Dictionary definitions show this use of the word, rupestrian, to be appropriate (Rupestrian 2014):
 
->Of art) done on rock or cave walls.
+>(Of art) done on rock or cave walls.
+
 >late 18th century: from modern Latin rupestris ‘found on rocks’ (from Latin *rupes* ‘rock’)
 
 ## Why imagery?
@@ -66,6 +69,7 @@ Dictionary definitions show this use of the word, rupestrian, to be appropriate 
 Why the word, imagery? Dialog with indigenous people in North America found that they were uncomfortable with the word “art” as a description for the creations of their ancestors, preferring the word imagery (DEAN 2006, 10–11).
 
 >The use of the word art is something I have a particular beef about, and this comes directly from the folks that I work with. The tribal elders in the region where I live in the Pacific Northwest asked me not to use that term, because they find it offensive. That is the case elsewhere, although dislike of the term is not universal. Personally, I am uncomfortable with the word art for this type of work and use the term imagery instead, partly in deference to my elders but also because my work has taught me that there is something else here.
+
 >— J. Claire Dean
 
 ## Tables and trees
