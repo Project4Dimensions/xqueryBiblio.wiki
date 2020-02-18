@@ -58,7 +58,7 @@ In 2000, Chippindale returns to the the defense of the term in an article of *Am
 
 In 1989, members of the Cooperativa Archeologica «Le Orme dell’Uomo» advocated the term “rupestrian archaeology” to describe an archaeological approach to such material (FOSSATI 1997).
 
-Dictionary definitions show this use of the word, rupestrian, to be appropriate (Rupestrian 2014):
+Dictionary definitions show this use of the word, rupestrian, to be appropriate (OXFORD UNIVERSITY PRESS 2020):
 
 >(Of art) done on rock or cave walls.
 
@@ -80,6 +80,7 @@ Established relational models have rigid table-like structures. So-called ‘doc
 
 Two widely adopted standard formats or encodings characterize semi-structured information: XML (Extensible Markup Language) (HAROLD and MEANS 2004) and JSON (JavaScript Object Notation) (CROCKFORD 2008).
 
+<pre>
 <personname>
     <firstname>Aziz</firstname>
     <surname>Ab’Saber</surname>
@@ -95,6 +96,7 @@ Two widely adopted standard formats or encodings characterize semi-structured in
 }
 
 *A fragment of JSON*
+<pre>
 
 ## Before XML and JSON
 
@@ -253,7 +255,7 @@ JAFFE, Ludwig. 2010.
 Meeting of the British Rock Art Group, May 8.
 University of Cambridge McDonald Institute for Archaeological Research, Cambridge, UK.
 
-Oxford University Press. 2020.
+OXFORD UNIVERSITY PRESS. 2020.
 rupestrian.
 *Lexico.com*. 18 February.
 [https://www.lexico.com/definition/rupestrian][14].
