@@ -4,7 +4,7 @@ It hosts an XQuery bibliography app for the Serra da Capivara, Piauí,  Brazil. 
 
 The biblio-pt.xar package is in Portuguese. An English biblio-en.xar package is underway. There are 36 sample entries.
 
-The article “Behind a ‘NoSQL’ approach (…)” documents the  venture ([a]). The article is follows below.
+The article “Behind a ‘NoSQL’ approach (…)”, which documents the  venture, follows below ([a]).
 
 ## Reference
 
