@@ -127,9 +127,9 @@ Initial content consisted of a bibliography written in a LibreOffice ODT file co
 ANDERSON, Tim. 2001.
 The XML Revolution. An interview with Charles Goldfarb.
 *The XML Handbook.* 4 April 2014.
-[http://www.xmlhandbook.com/press/anderson.htm][1].
+[http://xmlhandbook.com/press/anderson.htm][1].
 
-[1]: http://www.xmlhandbook.com/press/anderson.htm
+[1]: http://xmlhandbook.com/press/anderson.htm
 
 BASEX. 2014.
 *BaseX | The XML Database.* 11 May.
@@ -139,9 +139,9 @@ BASEX. 2014.
 
 BERNERS-LEE, Tim. 1998.
 The World Wide Web: A very short personal history. *People of the W3C*. 7 May.
-[http://www.w3.org/People/Berners-Lee/ShortHistory.html][3].
+[https://www.w3.org/People/Berners-Lee/ShortHistory.html][3].
 
-[3]: http://www.w3.org/People/Berners-Lee/ShortHistory.html
+[3]: https://www.w3.org/People/Berners-Lee/ShortHistory.html
 
 
 CARROLL, Lewis. 1917.
@@ -153,9 +153,9 @@ CARROLL, Lewis. 1917.
 
 CHAPPLE, Mike. 2014.
 *The ACID Model. About Databases.* 12 May.
-[http://databases.about.com/od/specificproducts/a/acid.htm][5].
+[https://www.lifewire.com/the-acid-model-1019731][5].
 
-[5]: http://databases.about.com/od/specificproducts/a/acid.htm
+[5]: https://www.lifewire.com/the-acid-model-1019731
 
 CHECKLAND, Peter, and Sue HOLWELL. 1997.
 *Information, Systems and Information Systems: Making Sense of the Field.*
@@ -189,7 +189,7 @@ DocBook: Write Once, Read Anywhere Documentation.
 DEAN, J. Claire. 2006.
 Preserving a Worldwide Heritage: A Discussion about Rock Art Conservation.
 *Conservation Perspectives, The GCI Newsletter*, 21 (3):10–15.
-[http://www.getty.edu/conservation/publications_resources/newsletters/pdf/v21n3.pdf][8].
+[http://getty.edu/conservation/publications_resources/newsletters/pdf/v21n3.pdf][8].
 
 [8]: http://www.getty.edu/conservation/publications_resources/newsletters/pdf/v21n3.pdf
 
@@ -200,15 +200,15 @@ Sebastopol: O’Reilly Media.
 EVANS, Eric. 2009.
 NOSQL 2009.
 *Eric Evans’ Weblog*. 12 May.
-[http://blog.sym-link.com/2009/05/12/nosql_2009.html][9].
+[http://blog.sym-link.com/posts/2009/12/nosql_2009/][9].
 
-[9]: http://blog.sym-link.com/2009/05/12/nosql_2009.html
+[9]: http://blog.sym-link.com/posts/2009/12/nosql_2009/
 
 EXIST-DB. 2014.
 eXist-db Open Source Native XML Database. 11 May.
-[http://exist-db.org/exist/apps/homepage/index.html][10].
+[http://exist-db.org/][10].
 
-[10]: http://exist-db.org/exist/apps/homepage/index.html
+[10]: http://exist-db.org/
 
 FOSSATI, Angelo. 1997.
 Rupestrian Archaeology.
@@ -224,9 +224,9 @@ GENNICK, Jonathan. 2010.
 GOLDFARB, Charles F. 1996.
 The Roots of SGML - A Personal Recollection.
 *Charles F. Goldfarb’s SGML Source Home Page*. 4 April, 2014.
-[http://www.sgmlsource.com/history/roots.htm][12].
+[http://sgmlsource.com/history/roots.htm][12].
 
-[12]: http://www.sgmlsource.com/history/roots.htm
+[12]: http://sgmlsource.com/history/roots.htm
 
 HAROLD, Elliotte Rusty, and W. Scott MEANS. 2004.
 *XML in a Nutshell.*
@@ -249,12 +249,12 @@ JAFFE, Ludwig. 2010.
 Meeting of the British Rock Art Group, May 8.
 University of Cambridge McDonald Institute for Archaeological Research, Cambridge, UK.
 
-Rupestrian. 2014.
-*Oxford Dictionaries.*
-Oxford: Oxford University Press. 11 May.
-[http://www.oxforddictionaries.com/us/definition/english/rupestrian][14].
+Oxford University Press. 2020.
+rupestrian.
+*Lexico.com*. 18 February.
+[https://www.lexico.com/definition/rupestrian][14].
 
-[14]: http://www.oxforddictionaries.com/us/definition/english/rupestrian
+[14]: https://www.lexico.com/definition/rupestrian
 
 ROBBINS, Jennifer Niederst. 2010.
 *HTML & XHTML Pocket Reference.* 192p.
@@ -263,9 +263,9 @@ Sebastopol: O’Reilly Media.
 ROE, Charles. 2012.
 NoSQL or NoREL? A Short Account of Taxonomic Development.
 *Learn Data Management at DATAVERSITY*. 15 February.
-[http://www.dataversity.net/nosql-or-norel-a-short-account-of-taxonomic-development/][15].
+[https://www.dataversity.net/nosql-or-norel-a-short-account-of-taxonomic-development/][15].
 
-[15]: http://www.dataversity.net/nosql-or-norel-a-short-account-of-taxonomic-development/
+[15]: https://www.dataversity.net/nosql-or-norel-a-short-account-of-taxonomic-development/
 
 SIMPSON, John E. 2002.
 *XPath and XPointer: Locating Content in XML Documents.* 210p.
@@ -274,9 +274,9 @@ Sebastopol: O’Reilly Media.
 STROZZI, Carlo. 2010.
 NoSQL. A Relational Database Management System.
 *NoSQL Relational Database Management System*. 4 April, 2014.
-[http://www.strozzi.it/cgi-bin/CSA/tw7/I/en_US/NoSQL/][16].
+[http://www.strozzi.it/cgi-bin/CSA/tw7/I/en_US/nosql/Home%20Page][16].
 
-[16]: http://www.strozzi.it/cgi-bin/CSA/tw7/I/en_US/NoSQL/
+[16]: http://www.strozzi.it/cgi-bin/CSA/tw7/I/en_US/nosql/Home%20Page
 
 STUBBLEBINE, Tony. 2007.
 *Regular Expression Pocket Reference*. 128p.
