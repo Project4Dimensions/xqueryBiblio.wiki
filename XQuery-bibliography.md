@@ -58,8 +58,8 @@ In 1989, members of the Cooperativa Archeologica «Le Orme dell’Uomo» advocat
 
 Dictionary definitions show this use of the word, rupestrian, to be appropriate (OXFORD UNIVERSITY PRESS 2020):
 
->(Of art) done on rock or cave walls.<br>
->late 18th century: from modern Latin rupestris ‘found on rocks’<br>
+>(of art) done on rock or cave walls.<br>
+>Late 18th century: from modern Latin rupestris ‘found on rocks’<br>
 >(from Latin *rupes* ‘rock’)
 
 ## Why imagery?
