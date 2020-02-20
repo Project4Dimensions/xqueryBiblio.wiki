@@ -1,4 +1,4 @@
-This repository keeps XQuery code for eXist-db ([1, 2]), a bibliography app for Serra da Capivara, Piauí, Brazil. Users can create new entries and search by author surname, year and title. The [XAR] package has a Portuguese interface. It has 36 sample entries. One in English is underway. See the article “Behind a ‘NoSQL’ approach (…)” ([3]), which documents the venture.
+This repository keeps XQuery code for eXist-db ([1], [2]), a bibliography app for Serra da Capivara, Piauí, Brazil. Users can create new entries and search by author surname, year and title. The [XAR] package has a Portuguese interface. It has 36 sample entries. One in English is underway. See the article “Behind a ‘NoSQL’ approach (…)” ([3]), which documents the venture.
 
 ## References
 
