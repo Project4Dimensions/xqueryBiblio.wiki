@@ -15,6 +15,10 @@ eXist-db.org. 2018.
 
 [1]: http://exist-db.org/exist/apps/homepage/index.html
 
+eXist-db.org. 2020.
+“eXist-db - The Open Source Native XML Database.”
+[https://github.com/eXist-db/exist][2]
+
 [2]: https://github.com/eXist-db/exist
 
 [3]:
