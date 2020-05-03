@@ -114,19 +114,19 @@ Initial content consisted of a bibliography written in a LibreOffice ODT file co
 
 ANDERSON, Tim. 2001.
 The XML Revolution. An interview with Charles Goldfarb.
-*The XML Handbook.* 4 April 2014.
+*The XML Handbook.* 4 April 2014.  
 [http://xmlhandbook.com/press/anderson.htm][1].
 
 [1]: http://xmlhandbook.com/press/anderson.htm
 
 BASEX. 2014.
-*BaseX | The XML Database.* 11 May.
+*BaseX | The XML Database.* 11 May.  
 [http://basex.org/][2].
 
 [2]: http://basex.org/
 
 BERNERS-LEE, Tim. 1998.
-The World Wide Web: A very short personal history. *People of the W3C*. 7 May.
+The World Wide Web: A very short personal history. *People of the W3C*. 7 May.  
 [https://www.w3.org/People/Berners-Lee/ShortHistory.html][3].
 
 [3]: https://www.w3.org/People/Berners-Lee/ShortHistory.html
@@ -134,13 +134,13 @@ The World Wide Web: A very short personal history. *People of the W3C*. 7 May.
 
 CARROLL, Lewis. 1917.
 *Through the Looking Glass, and What Alice Found There.*
-232p, 99. Chicago: Rand McNally.
+232p, 99. Chicago: Rand McNally.  
 [https://ia600309.us.archive.org/17/items/throughlookinggl00carr7/throughlookinggl00carr7.pdf][4].
 
 [4]: https://ia600309.us.archive.org/17/items/throughlookinggl00carr7/throughlookinggl00carr7.pdf
 
 CHAPPLE, Mike. 2014.
-*The ACID Model. About Databases.* 12 May.
+*The ACID Model. About Databases.* 12 May.  
 [https://www.lifewire.com/the-acid-model-1019731][5].
 
 [5]: https://www.lifewire.com/the-acid-model-1019731
@@ -158,7 +158,7 @@ Capta and Data: On the True Nature of Archaeological Information.
 
 CODD, E. F. 1970.
 A Relational Model of Data for Large Shared Data Banks.
-*Communications of the ACM*, 13 (6):377–387.
+*Communications of the ACM*, 13 (6):377–387.  
 [http://www.seas.upenn.edu/~zives/03f/cis550/codd.pdf][6].
 
 [6]: http://www.seas.upenn.edu/~zives/03f/cis550/codd.pdf
@@ -169,14 +169,14 @@ Sebastopol: O’Reilly Media.
 
 D’ABREO, Lara. 2007.
 DocBook: Write Once, Read Anywhere Documentation.
-*Java Zone*. 7 September.
+*Java Zone*. 7 September.  
 [http://www.devx.com/Java/Article/35301][7].
 
 [7]: http://www.devx.com/Java/Article/35301
 
 DEAN, J. Claire. 2006.
 Preserving a Worldwide Heritage: A Discussion about Rock Art Conservation.
-*Conservation Perspectives, The GCI Newsletter*, 21 (3):10–15.
+*Conservation Perspectives, The GCI Newsletter*, 21 (3):10–15.  
 [http://getty.edu/conservation/publications_resources/newsletters/pdf/v21n3.pdf][8].
 
 [8]: http://www.getty.edu/conservation/publications_resources/newsletters/pdf/v21n3.pdf
@@ -187,20 +187,20 @@ Sebastopol: O’Reilly Media.
 
 EVANS, Eric. 2009.
 NOSQL 2009.
-*Eric Evans’ Weblog*. 12 May.
+*Eric Evans’ Weblog*. 12 May.  
 [http://blog.sym-link.com/posts/2009/12/nosql_2009/][9].
 
 [9]: http://blog.sym-link.com/posts/2009/12/nosql_2009/
 
 EXIST-DB. 2014.
-eXist-db Open Source Native XML Database. 11 May.
+eXist-db Open Source Native XML Database. 11 May.  
 [http://exist-db.org/][10].
 
 [10]: http://exist-db.org/
 
 FOSSATI, Angelo. 1997.
 Rupestrian Archaeology.
-*Tracce – Online rock art bulletin*, 6. 8 January.
+*Tracce – Online rock art bulletin*, 6. 8 January.  
 [http://www.rupestre.net/tracce/?p=1161][11].
 
 [11]: http://www.rupestre.net/tracce/?p=1161
@@ -211,7 +211,7 @@ GENNICK, Jonathan. 2010.
 
 GOLDFARB, Charles F. 1996.
 The Roots of SGML - A Personal Recollection.
-*Charles F. Goldfarb’s SGML Source Home Page*. 4 April, 2014.
+*Charles F. Goldfarb’s SGML Source Home Page*. 4 April, 2014.  
 [http://sgmlsource.com/history/roots.htm][12].
 
 [12]: http://sgmlsource.com/history/roots.htm
@@ -222,7 +222,7 @@ HAROLD, Elliotte Rusty, and W. Scott MEANS. 2004.
 
 HAUGEN, Knut. 2010.
 A Brief History of NoSQL.
-*All About the Code*. 16 March.
+*All About the Code*. 16 March.  
 [http://blog.knuthaugen.no/2010/03/a-brief-history-of-nosql.html][13].
 
 [13]: http://blog.knuthaugen.no/2010/03/a-brief-history-of-nosql.html
@@ -239,7 +239,7 @@ University of Cambridge McDonald Institute for Archaeological Research, Cambridg
 
 OXFORD UNIVERSITY PRESS. 2020.
 rupestrian.
-*Lexico.com*. 18 February.
+*Lexico.com*. 18 February.  
 [https://www.lexico.com/definition/rupestrian][14].
 
 [14]: https://www.lexico.com/definition/rupestrian
@@ -250,7 +250,7 @@ Sebastopol: O’Reilly Media.
 
 ROE, Charles. 2012.
 NoSQL or NoREL? A Short Account of Taxonomic Development.
-*Learn Data Management at DATAVERSITY*. 15 February.
+*Learn Data Management at DATAVERSITY*. 15 February.  
 [https://www.dataversity.net/nosql-or-norel-a-short-account-of-taxonomic-development/][15].
 
 [15]: https://www.dataversity.net/nosql-or-norel-a-short-account-of-taxonomic-development/
@@ -261,7 +261,7 @@ Sebastopol: O’Reilly Media.
 
 STROZZI, Carlo. 2010.
 NoSQL. A Relational Database Management System.
-*NoSQL Relational Database Management System*. 4 April, 2014.
+*NoSQL Relational Database Management System*. 4 April, 2014.  
 [http://www.strozzi.it/cgi-bin/CSA/tw7/I/en_US/nosql/Home%20Page][16].
 
 [16]: http://www.strozzi.it/cgi-bin/CSA/tw7/I/en_US/nosql/Home%20Page
